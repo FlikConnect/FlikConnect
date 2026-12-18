@@ -1,5 +1,7 @@
 # Flik Connect
 
+**[Try Token Replay in your browser →](https://flikconnect.com/token-replay)** Compare AI costs with and without prompt caching.
+
 We run an independent [AntSeed](https://antseed.com/) seller for Venice AI models. Developers can buy inference by the token. Venice DIEM holders can offer spare capacity and receive USDC on Base when paid work settles.
 
 [Models and prices](https://flikconnect.com/buy#models) · [Network activity](https://flikconnect.com/live) · [Holder guide](https://flikconnect.com/docs#holders) · [Verify Flik](https://github.com/FlikConnect/antseed-verification)
